@@ -1,0 +1,543 @@
+[
+ {
+  "cover": "BAB",
+  "book": "Bible Activity Book",
+  "facts": "106 large-print puzzles: word searches, crosswords,<br>cryptograms, trivia and mazes · answer key",
+  "id": "b2_t11_reference",
+  "kind": "trivia",
+  "kicker": "Bible Trivia 11 · Famous verses",
+  "h1": "Do you know <em>where these verses are?</em>",
+  "sub": "Answers in the book",
+  "qs": [
+   [
+    "1. \"For God so loved the world\" is found in which book?",
+    [
+     "John",
+     "Romans",
+     "Luke",
+     "Acts"
+    ]
+   ],
+   [
+    "2. \"The LORD is my shepherd\" opens which Psalm?",
+    [
+     "Psalm 1",
+     "Psalm 91",
+     "Psalm 23",
+     "Psalm 100"
+    ]
+   ],
+   [
+    "3. \"In the beginning God created the heaven and the earth\" opens which book?",
+    [
+     "Exodus",
+     "Genesis",
+     "John",
+     "Psalms"
+    ]
+   ],
+   [
+    "4. \"I can do all things through Christ\" is from which letter?",
+    [
+     "Galatians",
+     "Ephesians",
+     "Colossians",
+     "Philippians"
+    ]
+   ],
+   [
+    "5. The love chapter, \"charity suffereth long,\" is which chapter?",
+    [
+     "1 Corinthians 13",
+     "Romans 8",
+     "John 15",
+     "Psalm 119"
+    ]
+   ]
+  ],
+  "cta": "See the answers inside"
+ },
+ {
+  "cover": "WS2",
+  "book": "Bible Word Search · Volume Two",
+  "facts": "100 Scripture puzzles in 20-point print<br>Answer key included",
+  "cta": "99 more puzzles inside",
+  "src": "/home/claude/books/v2.txt",
+  "kind": "ws",
+  "id": "b2_ws2_renewing",
+  "n": 97,
+  "count": 13,
+  "kicker": "Puzzle 97 · Romans 12:2",
+  "h1": "A new-year word search: <em>be ye transformed</em>"
+ },
+ {
+  "cover": "BAB",
+  "book": "Bible Activity Book",
+  "facts": "106 large-print puzzles: word searches, crosswords,<br>cryptograms, trivia and mazes · answer key",
+  "id": "b2_fill1_promises",
+  "kind": "fill",
+  "kicker": "Fill in the Blank 1 · KJV",
+  "h1": "Can you finish <em>these 5 promises?</em>",
+  "sub": "Use the word bank. Some words are extra.",
+  "bank": [
+   "CHRIST",
+   "AFRAID",
+   "CARE",
+   "COMFORT",
+   "COURAGE",
+   "GOOD",
+   "HELP",
+   "JOY",
+   "MERCY",
+   "PEACE",
+   "REST",
+   "SHEPHERD",
+   "SHIELD",
+   "STRENGTHEN"
+  ],
+  "items": [
+   [
+    "The LORD is my ____________; I shall not want.",
+    "PSALM 23:1"
+   ],
+   [
+    "Come unto me, all ye that labour and are heavy laden, and I will give you ____________.",
+    "MATTHEW 11:28"
+   ],
+   [
+    "All things work together for ____________ to them that love God.",
+    "ROMANS 8:28"
+   ],
+   [
+    "Fear thou not; for I am with thee: I will ____________ thee.",
+    "ISAIAH 41:10"
+   ],
+   [
+    "God is our refuge and strength, a very present ____________ in trouble.",
+    "PSALM 46:1"
+   ]
+  ],
+  "cta": "5 more promises inside"
+ },
+ {
+  "cover": "WS2",
+  "book": "Bible Word Search · Volume Two",
+  "facts": "100 Scripture puzzles in 20-point print<br>Answer key included",
+  "cta": "99 more puzzles inside",
+  "src": "/home/claude/books/v2.txt",
+  "kind": "ws",
+  "id": "b2_ws2_psalm91",
+  "n": 52,
+  "count": 13,
+  "kicker": "Puzzle 52 · Large print",
+  "h1": "Psalm 91 word search: <em>find all 13</em>"
+ },
+ {
+  "cover": "BAB",
+  "book": "Bible Activity Book",
+  "facts": "106 large-print puzzles: word searches, crosswords,<br>cryptograms, trivia and mazes · answer key",
+  "id": "b2_maze7_daniel",
+  "kind": "maze",
+  "img": "maze_115",
+  "ttl": "Maze 7 · Daniel's Deliverance",
+  "kicker": "Bible maze",
+  "h1": "Find the way out of <em>the lions' den</em>",
+  "sub": "Print it or trace it with your finger",
+  "cta": "26 more Bible mazes"
+ },
+ {
+  "cover": "WS1",
+  "book": "Bible Word Search · Volume One",
+  "facts": "100 Scripture puzzles in 20-point print<br>Answer key included",
+  "cta": "99 more puzzles inside",
+  "src": "/home/claude/books/v1.txt",
+  "kind": "ws",
+  "id": "b2_ws1_women",
+  "n": 40,
+  "count": 14,
+  "kicker": "Puzzle 40 · Large print",
+  "h1": "Women of the Bible: <em>can you find all 14?</em>"
+ },
+ {
+  "cover": "BAB",
+  "book": "Bible Activity Book",
+  "facts": "106 large-print puzzles: word searches, crosswords,<br>cryptograms, trivia and mazes · answer key",
+  "id": "b2_t1_beginnings",
+  "kind": "trivia",
+  "kicker": "Bible Trivia 1 · Old Testament beginnings",
+  "h1": "How well do you know <em>Genesis?</em>",
+  "sub": "5 questions · answers in the book",
+  "qs": [
+   [
+    "1. On which day did God make the sun, moon and stars?",
+    [
+     "The fourth day",
+     "The first day",
+     "The second day",
+     "The sixth day"
+    ]
+   ],
+   [
+    "2. What guarded the way to the tree of life?",
+    [
+     "A great wall",
+     "A deep river",
+     "Cherubims and a flaming sword",
+     "A pillar of cloud"
+    ]
+   ],
+   [
+    "3. Who was the first son of Adam and Eve?",
+    [
+     "Abel",
+     "Seth",
+     "Enoch",
+     "Cain"
+    ]
+   ],
+   [
+    "4. What was Abel's occupation?",
+    [
+     "A tiller of the ground",
+     "A keeper of sheep",
+     "A fisherman",
+     "A carpenter"
+    ]
+   ],
+   [
+    "5. Of what wood was Noah told to build the ark?",
+    [
+     "Gopher wood",
+     "Cedar",
+     "Acacia",
+     "Olive"
+    ]
+   ]
+  ],
+  "cta": "See the answers inside"
+ },
+ {
+  "cover": "WS1",
+  "book": "Bible Word Search · Volume One",
+  "facts": "100 Scripture puzzles in 20-point print<br>Answer key included",
+  "cta": "99 more puzzles inside",
+  "src": "/home/claude/books/v1.txt",
+  "kind": "ws",
+  "id": "b2_ws1_fruit",
+  "n": 28,
+  "count": 13,
+  "kicker": "Puzzle 28 · Galatians 5",
+  "h1": "The Fruit of the Spirit: <em>find all 13 words</em>"
+ },
+ {
+  "cover": "BAB",
+  "book": "Bible Activity Book",
+  "facts": "106 large-print puzzles: word searches, crosswords,<br>cryptograms, trivia and mazes · answer key",
+  "id": "b2_fill7_beatitudes",
+  "kind": "fill",
+  "kicker": "Fill in the Blank 7 · Matthew 5",
+  "h1": "Can you complete <em>the Beatitudes?</em>",
+  "sub": "Use the word bank. Some words are extra.",
+  "bank": [
+   "ASK",
+   "GATE",
+   "HUMBLE",
+   "KINGDOM",
+   "MEEK",
+   "MERCIFUL",
+   "MOURN",
+   "PEACEMAKERS",
+   "POOR",
+   "PURE",
+   "RICHES",
+   "SALT",
+   "SHINE",
+   "TREASURES"
+  ],
+  "items": [
+   [
+    "Blessed are the ____________ in spirit: for theirs is the kingdom of heaven.",
+    "MATTHEW 5:3"
+   ],
+   [
+    "Blessed are they that ____________: for they shall be comforted.",
+    "MATTHEW 5:4"
+   ],
+   [
+    "Blessed are the ____________: for they shall inherit the earth.",
+    "MATTHEW 5:5"
+   ],
+   [
+    "Blessed are the ____________ in heart: for they shall see God.",
+    "MATTHEW 5:8"
+   ],
+   [
+    "Blessed are the ____________: for they shall be called the children of God.",
+    "MATTHEW 5:9"
+   ]
+  ],
+  "cta": "Check your answers inside"
+ },
+ {
+  "cover": "BAB",
+  "book": "Bible Activity Book",
+  "facts": "106 large-print puzzles: word searches, crosswords,<br>cryptograms, trivia and mazes · answer key",
+  "id": "b2_t6_miracles",
+  "kind": "trivia",
+  "kicker": "Bible Trivia 6 · Miracles of Jesus",
+  "h1": "Miracles of Jesus: <em>5 quick questions</em>",
+  "sub": "Answers in the book",
+  "qs": [
+   [
+    "1. How many loaves fed the five thousand?",
+    [
+     "Two",
+     "Seven",
+     "Five",
+     "Twelve"
+    ]
+   ],
+   [
+    "2. How many baskets of fragments were taken up?",
+    [
+     "Twelve",
+     "Five",
+     "Seven",
+     "Three"
+    ]
+   ],
+   [
+    "3. Whom did Jesus raise after he had been dead four days?",
+    [
+     "Jairus' daughter",
+     "The widow's son",
+     "Lazarus",
+     "Tabitha"
+    ]
+   ],
+   [
+    "4. What did Jesus say to calm the storm?",
+    [
+     "Be not afraid",
+     "Peace, be still",
+     "Rise and walk",
+     "It is finished"
+    ]
+   ],
+   [
+    "5. Which disciple walked on the water toward Jesus?",
+    [
+     "Peter",
+     "John",
+     "James",
+     "Andrew"
+    ]
+   ]
+  ],
+  "cta": "See the answers inside"
+ },
+ {
+  "cover": "WS2",
+  "book": "Bible Word Search · Volume Two",
+  "facts": "100 Scripture puzzles in 20-point print<br>Answer key included",
+  "cta": "99 more puzzles inside",
+  "src": "/home/claude/books/v2.txt",
+  "kind": "ws",
+  "id": "b2_ws2_songofsongs",
+  "n": 54,
+  "count": 13,
+  "kicker": "Puzzle 54 · Large print",
+  "h1": "A Song of Songs <em>word search</em> for Valentine's"
+ },
+ {
+  "cover": "WS1",
+  "book": "Bible Word Search · Volume One",
+  "facts": "100 Scripture puzzles in 20-point print<br>Answer key included",
+  "cta": "99 more puzzles inside",
+  "src": "/home/claude/books/v1.txt",
+  "kind": "ws",
+  "id": "b2_ws1_love",
+  "n": 36,
+  "count": 14,
+  "kicker": "Puzzle 36 · 1 Corinthians 13",
+  "h1": "Love is patient: <em>find all 14 words</em>"
+ },
+ {
+  "cover": "BAB",
+  "book": "Bible Activity Book",
+  "facts": "106 large-print puzzles: word searches, crosswords,<br>cryptograms, trivia and mazes · answer key",
+  "id": "b2_maze18_prodigal",
+  "kind": "maze",
+  "img": "maze_126",
+  "ttl": "Maze 18 · Home of the Prodigal",
+  "kicker": "Bible maze",
+  "h1": "Find the way back to <em>the father's house</em>",
+  "sub": "Luke 15 · print it or trace it with your finger",
+  "cta": "26 more Bible mazes"
+ },
+ {
+  "cover": "BAB",
+  "book": "Bible Activity Book",
+  "facts": "106 large-print puzzles: word searches, crosswords,<br>cryptograms, trivia and mazes · answer key",
+  "id": "b2_fill9_iam",
+  "kind": "fill",
+  "kicker": "Fill in the Blank 9 · Words of Jesus",
+  "h1": "\"I am the...\" <em>finish 5 sayings of Jesus</em>",
+  "sub": "Use the word bank. Some words are extra.",
+  "bank": [
+   "BLESSED",
+   "BREAD",
+   "CHILDREN",
+   "DOOR",
+   "FREE",
+   "GLORY",
+   "LIFE",
+   "LIGHT",
+   "MANSIONS",
+   "PEACE",
+   "SHEPHERD",
+   "TRUTH",
+   "VINE",
+   "WAY"
+  ],
+  "items": [
+   [
+    "I am the ____________ of life: he that cometh to me shall never hunger.",
+    "JOHN 6:35"
+   ],
+   [
+    "I am the good ____________: the good shepherd giveth his life for the sheep.",
+    "JOHN 10:11"
+   ],
+   [
+    "I am the ____________, ye are the branches.",
+    "JOHN 15:5"
+   ],
+   [
+    "I am the ____________, the truth, and the life.",
+    "JOHN 14:6"
+   ],
+   [
+    "In my Father's house are many ____________.",
+    "JOHN 14:2"
+   ]
+  ],
+  "cta": "Check your answers inside"
+ },
+ {
+  "cover": "BAB",
+  "book": "Bible Activity Book",
+  "facts": "106 large-print puzzles: word searches, crosswords,<br>cryptograms, trivia and mazes · answer key",
+  "id": "b2_t8_people",
+  "kind": "trivia",
+  "kicker": "Bible Trivia 8 · People of the Bible",
+  "h1": "Who's who in the Bible? <em>5 questions</em>",
+  "sub": "Answers in the book",
+  "qs": [
+   [
+    "1. Who was the oldest man recorded in the Bible?",
+    [
+     "Adam",
+     "Noah",
+     "Methuselah",
+     "Enoch"
+    ]
+   ],
+   [
+    "2. Who was the loyal Moabite woman who followed Naomi?",
+    [
+     "Esther",
+     "Rahab",
+     "Deborah",
+     "Ruth"
+    ]
+   ],
+   [
+    "3. Who hid the spies in Jericho?",
+    [
+     "Rahab",
+     "Ruth",
+     "Abigail",
+     "Jael"
+    ]
+   ],
+   [
+    "4. Who was the father of John the Baptist?",
+    [
+     "Joseph",
+     "Zacharias",
+     "Zebedee",
+     "Simeon"
+    ]
+   ],
+   [
+    "5. Which apostle was a tax collector?",
+    [
+     "Thomas",
+     "Philip",
+     "Matthew",
+     "Bartholomew"
+    ]
+   ]
+  ],
+  "cta": "See the answers inside"
+ },
+ {
+  "cover": "BAB",
+  "book": "Bible Activity Book",
+  "facts": "106 large-print puzzles: word searches, crosswords,<br>cryptograms, trivia and mazes · answer key",
+  "id": "b2_t5_parables",
+  "kind": "trivia",
+  "kicker": "Bible Trivia 5 · Teachings and parables",
+  "h1": "How well do you know <em>the parables?</em>",
+  "sub": "Answers in the book",
+  "qs": [
+   [
+    "1. In the parable of the sower, what does the seed represent?",
+    [
+     "The word of God",
+     "Faithful people",
+     "Good works",
+     "The kingdom's wealth"
+    ]
+   ],
+   [
+    "2. Which parable tells of a man who fell among thieves?",
+    [
+     "The Prodigal Son",
+     "The Rich Fool",
+     "The Good Samaritan",
+     "The Lost Coin"
+    ]
+   ],
+   [
+    "3. How many virgins in the parable were wise?",
+    [
+     "Three",
+     "Seven",
+     "Ten",
+     "Five"
+    ]
+   ],
+   [
+    "4. What did the prodigal son long to eat while feeding swine?",
+    [
+     "Barley bread",
+     "The husks the swine ate",
+     "Wild honey",
+     "Figs from the field"
+    ]
+   ],
+   [
+    "5. Where did Jesus preach the Beatitudes?",
+    [
+     "Mount Sinai",
+     "A mountain in Galilee",
+     "The Mount of Olives",
+     "Mount Carmel"
+    ]
+   ]
+  ],
+  "cta": "See the answers inside"
+ }
+]

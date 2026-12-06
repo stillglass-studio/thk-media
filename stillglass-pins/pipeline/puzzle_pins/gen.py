@@ -76,8 +76,14 @@ h1 em{color:#e6c27a;font-style:italic}
 """
 
 CSS_BIG = """
+.bank{text-align:center;font:700 25px/1.6 'Inter';color:#7a2f3a;letter-spacing:.05em;margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e3d5b6}
+.fi{display:flex;gap:18px;margin-bottom:18px;align-items:flex-start}
+.fn{flex:0 0 46px;height:46px;border-radius:50%;background:#16213e;color:#e6c27a;font:700 24px 'Lora';display:flex;align-items:center;justify-content:center}
+.ft{font:500 28px/1.3 'Lora',serif;color:#16213e}
+.fr{font:600 20px 'Inter';color:#9a7330;margin-top:4px;letter-spacing:.06em}
+
 .k-trivia .q{margin-bottom:20px}
-.k-trivia .q b{font-size:32px;margin-bottom:8px}
+.k-trivia .q b{font-size:30px;margin-bottom:8px}
 .k-trivia .opts{font-size:27px;gap:4px 24px}
 .k-trivia .card{padding:30px 36px}
 .k-trivia .ans{font-size:26px;margin-top:6px}
@@ -131,11 +137,20 @@ def steps_pin(p):
     s = ''.join(f"<div class='s'><div class='n'>{k+1}</div><div><b>{a}</b><p>{b}</p></div></div>" for k, (a, b) in enumerate(p['steps']))
     return top(p['kicker'], p['h1'], p.get('sub', '')) + f"<div class='body'><div class='card steps'>{s}</div></div>" + strip(p['cover'], p['book'], p['facts'], p['cta'])
 
-KIND = {'ws': ws_pin, 'trivia': trivia_pin, 'crypto': crypto_pin, 'steps': steps_pin}
+def maze_pin(p):
+    img = b64(HERE/'covers'/(p['img']+'.jpg'))
+    return top(p['kicker'], p['h1'], p.get('sub','')) + f"<div class='body'><div class='card' style='padding:22px;text-align:center'><div class='ttl'>{p['ttl']}</div><img src='{img}' style='height:{p.get('mh',760)}px'></div></div>" + strip(p['cover'], p['book'], p['facts'], p['cta'])
+
+def fill_pin(p):
+    bank = ' · '.join(p['bank'])
+    items = ''.join(f"<div class='fi'><span class='fn'>{k+1}</span><div><div class='ft'>{t}</div><div class='fr'>{r}</div></div></div>" for k,(t,r) in enumerate(p['items']))
+    return top(p['kicker'], p['h1'], p.get('sub','')) + f"<div class='body'><div class='card'><div class='ttl'>Word bank</div><div class='bank'>{bank}</div>{items}</div></div>" + strip(p['cover'], p['book'], p['facts'], p['cta'])
+
+KIND = {'maze': maze_pin, 'fill': fill_pin, 'ws': ws_pin, 'trivia': trivia_pin, 'crypto': crypto_pin, 'steps': steps_pin}
 
 if __name__ == '__main__':
-    pins = json.load(open(HERE / 'pins.json'))
-    only = sys.argv[1:]
+    pins = json.load(open(HERE / (sys.argv[1] if len(sys.argv)>1 and sys.argv[1].endswith('.json') else 'pins.json')))
+    only = [a for a in sys.argv[1:] if not a.endswith('.json')]
     with sync_playwright() as pw:
         br = pw.chromium.launch()
         pg = br.new_page(viewport={'width': 1000, 'height': 1500})
